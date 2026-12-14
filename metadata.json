@@ -1,0 +1,6 @@
+{
+  "name": "ورق / سكون — ماتشا مطحونة بالحجر",
+  "description": "متجر ورق / سكون للماتشا اليابانية الفاخرة المطحونة بالحجر مع تجربة تصفح سينمائية وتسوق متكامل بالجنيه المصري وخيارات دفع محلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
